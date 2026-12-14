@@ -1,0 +1,27 @@
+@font-face {
+  font-family: Satoshi;
+  src: url("https://vgbujcuwptvheqijyjbe.supabase.co/storage/v1/object/public/hmac-uploads/uploads/4aed2f49-a476-436f-bae8-f31aa18f46fa/1767920861040-60c1c779/Satoshi-Variable.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --background: #050505;
+  --surface: #111;
+  --border: #272727;
+  --ink: #ebebeb;
+  --heading: #fff;
+  --muted: #929292;
+  --accent: #ff6b50;
+  --gutter: 24px;
+  --container: 80rem;
+  --header-clearance: 6rem;
+  --dock-clearance: 6rem;
+}
+
+@media (min-width: 48rem) {
+  :root { --gutter: 48px; }
+}
+
