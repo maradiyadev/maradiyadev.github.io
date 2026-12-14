@@ -8,7 +8,7 @@ const titleWords = [
   { text: 'I study' },
   { text: 'information and communication technology', tone: 'muted' },
   { text: 'and work on' },
-  { text: 'AI, browser extensions, and data systems.', tone: 'accent' },
+  { text: 'AI, software development, and data systems.', tone: 'accent' },
 ].flatMap(({ text, tone }) => text.split(' ').map(word => ({ word, tone })));
 
 export function AboutSection() {
