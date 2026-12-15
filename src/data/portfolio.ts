@@ -57,8 +57,8 @@ export const experience = [
     period: 'Aug 2025–Present',
     location: 'Gandhinagar, Gujarat',
     highlights: [
-      'Tutored 7–8 students in mathematics for two hours each week to build confidence and prepare them for assessments.',
-      'Worked with 6–7 volunteers to plan weekly lessons, track student progress, and organize workshops.',
+      'Tutoring 7–8 students in mathematics for two hours each week to build confidence and prepare them for assessments.',
+      'Working with 6–7 volunteers to plan weekly lessons, track student progress, and organize workshops.',
     ],
   },
   {
