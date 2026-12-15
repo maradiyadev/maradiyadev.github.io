@@ -74,6 +74,14 @@ export const experience = [
 
 export const projects: Project[] = [
   {
+    name: 'AI Requirement Analyzer',
+    category: 'Applied AI',
+    details: 'Python / FastAPI / Ollama / JavaScript / Chrome Extension',
+    summary: 'Built a Chrome extension that transcribes Zoom conversations live and uses Llama 3.2 through a local FastAPI and Ollama backend to flag ambiguous or incomplete requirements, suggest clarifying questions, and refine requirements. Added requirement evaluation and plain-text export.',
+    image: image('photo-1588196749597-9ff075ee6b5b'),
+    href: 'https://github.com/maradiyadev/AI-Requirement-Analyzer',
+  },
+  {
     name: 'Mad-Eye Moody Lens',
     category: 'Applied AI',
     details: 'Audio Deepfake Detection & Chrome Extension / Python / PyTorch / Wav2Vec2 / FastAPI / JavaScript',
