@@ -92,7 +92,7 @@ a:hover { color: var(--accent); }
   .entry-heading { display: block; }
 }
 
-@page { margin: 13mm 15mm; }
+@page { margin: 11mm 15mm; }
 .resume-sections {
   position: sticky;
   top: 0;
@@ -125,16 +125,16 @@ a:hover { color: var(--accent); }
     --accent: #181e2a;
   }
   .resume-toolbar, .resume-sections { display: none; }
-  .resume-sheet { max-width: none; margin: 0; padding: 0; font-size: 9.5pt; line-height: 1.32; }
+  .resume-sheet { max-width: none; margin: 0; padding: 0; font-size: 9.5pt; line-height: 1.26; }
   .resume-header { padding: 0 0 .55rem; background: none; }
   .resume-header h1 { margin-bottom: .35rem; font: 700 25pt/1.1 Georgia, serif; letter-spacing: normal; text-transform: none; }
   .resume-header > p { font-size: inherit; }
   .resume-contact { margin-top: .3rem; }
-  .resume-sheet section { margin-top: .65rem; }
+  .resume-sheet section { margin-top: .5rem; }
   .resume-sheet h2 { font: 700 12pt/1.25 Georgia, serif; letter-spacing: normal; text-transform: none; padding-bottom: .2rem; margin-bottom: .32rem; break-after: avoid; }
   .resume-entry { break-inside: avoid; }
   .resume-entry h3, .entry-heading > p, .entry-detail { font-size: inherit; }
-  .resume-entry + .resume-entry { margin-top: .35rem; }
+  .resume-entry + .resume-entry { margin-top: .28rem; }
   .skills-list > div { grid-template-columns: 8rem 1fr; gap: .1rem .7rem; padding: 0; break-inside: avoid; }
   .skills-list > div + div { border-top: 0; }
   .skills-list dd { color: inherit; }
